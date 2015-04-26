@@ -1,5 +1,3 @@
-# Introduction
-
 In coding projects, milestones act as goals or objectives which the involved coders strive to achieve. Our past milestones and their revision-number are listed here amongst future milestones and features included.
 
 # Current Version
