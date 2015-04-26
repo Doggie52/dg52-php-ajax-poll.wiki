@@ -1,12 +1,10 @@
-# Introduction
-
 This page is mostly for developers to share ideas and suggestions for future work.
 
 ## Styling changes
  * Admin-panel
   * Re-design the admin control panel - make it stand out from the rest of the poll's style
  * Main
-  * <s>Re-do all UI, making it use a simple and [easy-to-use template system](TemplateClass)</s> **PARTIALLY DONE**
+  * <s>Re-do all UI, making it use a simple and [easy-to-use template system](Template-Class)</s> **PARTIALLY DONE**
   * <s>Implement sleeker voting than `<option>`-based answers</s> **DONE**
   * <s>Add a _loading_-image for all AJAX requests</s> **DONE**
   * Implement a graphical view of the results of a poll for both admins and users
