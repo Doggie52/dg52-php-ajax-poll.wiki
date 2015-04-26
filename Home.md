@@ -1,1 +1,1 @@
-Welcome to the dg52-php-ajax-poll wiki!
+Welcome to the wiki! Please see the pages linked on the right-hand side for more information.
