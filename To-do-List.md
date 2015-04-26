@@ -1,0 +1,34 @@
+# Introduction
+
+This page is mostly for developers to share ideas and suggestions for future work.
+
+## Styling changes
+ * Admin-panel
+  * Re-design the admin control panel - make it stand out from the rest of the poll's style
+ * Main
+  * <s>Re-do all UI, making it use a simple and [easy-to-use template system](TemplateClass)</s> **PARTIALLY DONE**
+  * <s>Implement sleeker voting than `<option>`-based answers</s> **DONE**
+  * <s>Add a _loading_-image for all AJAX requests</s> **DONE**
+  * Implement a graphical view of the results of a poll for both admins and users
+   * Perhaps make use of some GD library or so
+   * Generally re-work the structure for displaying results
+  * Re-design entire poll-interface
+
+## Fixes
+ * <s>Navigation inside the admin-panel must be intuitive and easy-to-use</s> **PARTIALLY DONE**
+  * <s>Support editing of multiple polls - allow admin to select which to edit</s> **DONE**
+  * <s>Generally support multiple polls, making use of the `show` boolean to specify which to show and which to hide</s> *DONE*
+  * Make use of AJAX inside the admin-panel
+ * Allow functions like `displayPoll()` and `displayVote()` to use the `template` class
+ * Implement a settings page inside the admin-panel
+  * Perhaps include a method of switching styles
+   * <s>The above requires an entire new structure for styles</s> **PARTIALLY DONE**
+
+# What we strive for
+
+We as developers and contributors must strive for the following:
+ * In all Wiki articles, commit messages and other areas we must keep the English used at a flawless and professional level
+ * We must always thoroughly test our changes before committing them
+ * We must always attempt to in detail explain changes that we commit
+ * We must never in public attack or blame authors of previous revisions
+ * We must, however, be honest, neutral and level-headed at all times
